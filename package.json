@@ -1,0 +1,22 @@
+{
+  "name": "dial-clock",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A clock with the minutes on a sliding dial",
+  "author": "Roman Galeev, Ruslan Nadyrshin",
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/main.js",
+    "build": "busy-cli build",
+    "app:install": "busy-cli app install",
+    "app:run": "busy-cli app run",
+    "app:stop": "busy-cli app stop",
+    "app:uninstall": "busy-cli app uninstall"
+  },
+  "engines": {
+    "node": ">=24 <26"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "^0.6.0"
+  }
+}

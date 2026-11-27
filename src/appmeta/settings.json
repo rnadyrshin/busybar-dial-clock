@@ -1,0 +1,75 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "accent": {
+      "type": "enum",
+      "label": "Accent colour",
+      "description": "Colour of the hour digits, AM/PM and the minute marker.",
+      "default": "amber",
+      "options": [
+        {
+          "value": "amber",
+          "label": "Amber"
+        },
+        {
+          "value": "orange",
+          "label": "Nixie orange"
+        },
+        {
+          "value": "red",
+          "label": "LED red"
+        },
+        {
+          "value": "yellow",
+          "label": "Yellow"
+        },
+        {
+          "value": "green",
+          "label": "LED green"
+        },
+        {
+          "value": "cyan",
+          "label": "VFD cyan"
+        },
+        {
+          "value": "blue",
+          "label": "LCD blue"
+        },
+        {
+          "value": "white",
+          "label": "White"
+        },
+        {
+          "value": "pink",
+          "label": "Pink"
+        },
+        {
+          "value": "violet",
+          "label": "Violet"
+        }
+      ]
+    },
+    "hour_format": {
+      "type": "enum",
+      "label": "Hour format",
+      "default": "12",
+      "options": [
+        {
+          "value": "12",
+          "label": "12-hour, with AM/PM"
+        },
+        {
+          "value": "24",
+          "label": "24-hour"
+        }
+      ]
+    },
+    "led_glow": {
+      "type": "boolean",
+      "label": "Status LEDs glow",
+      "description": "Light the status LEDs in the accent colour while the clock is on screen.",
+      "default": true
+    }
+  }
+}
